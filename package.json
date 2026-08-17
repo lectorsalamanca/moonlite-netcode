@@ -1,0 +1,47 @@
+{
+  "name": "moonlite-netcode",
+  "version": "1.0.0",
+  "description": "Wire protocol, clock sync, quantization and the deterministic mini-game sims behind MoonLite (play.moonlite.gg)",
+  "type": "module",
+  "license": "MIT",
+  "author": "Efe Atasayar",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lectorsalamanca/moonlite-netcode.git"
+  },
+  "keywords": [
+    "netcode",
+    "multiplayer",
+    "websocket",
+    "binary-protocol",
+    "clock-sync",
+    "quantization",
+    "deterministic",
+    "game-simulation",
+    "typescript"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "worker",
+    "worklet"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
